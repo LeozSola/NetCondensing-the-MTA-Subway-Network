@@ -1,0 +1,18 @@
+# Local datasets / outputs
+Data/
+
+# Upstream NetCondense snapshot (download separately)
+NetCondense-master/
+
+# Local virtual environment
+venv/
+
+# Python cache / junk
+__pycache__/
+*.py[cod]
+*.pkl
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
